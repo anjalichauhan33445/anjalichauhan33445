@@ -70,7 +70,7 @@
         <li>Processed 2,500+ records with feature engineering & normalization</li>
         <li>Compared Linear Regression vs Random Forest</li>
         <li>~92% prediction accuracy, ~18% error reduction over baseline</li>
-        <li>Streamlit UI for interactive visualization</li>
+        <li>Streamlit UI for interactive visualization (prototype) and a separate FastAPI prediction endpoints.</li>
       </ul>
       <code>Python · Pandas · scikit-learn · Streamlit</code>
     </td>
